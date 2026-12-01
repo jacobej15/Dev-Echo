@@ -18,7 +18,7 @@ A front-end campus directory prototype for the University of North Alabama proje
 ### Application Links
 
 - GitHub Repo: (https://github.com/jacobej15/Dev-Echo)
-- GitHub Pages: YOUR_GITHUB_PAGES_URL
+- GitHub Pages: (https://github.com/jacobej15/Dev-Echo.git)
 - GCP Deployment: YOUR_HTTPS_SUBDOMAIN
 - GCP External IP: YOUR_STATIC_IP
 
