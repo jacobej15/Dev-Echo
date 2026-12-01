@@ -13,6 +13,30 @@ A front-end campus directory prototype for the University of North Alabama proje
 - The admin inspector displays demo users, records, session storage, and the complete application state.
 - Demo credentials and meaningful load, sign-in, and data-operation logs are printed to the browser console.
 
+## ECHO Deployment
+
+### Application Links
+
+- GitHub Repo: YOUR_REPOSITORY_URL
+- GitHub Pages: YOUR_GITHUB_PAGES_URL
+- GCP Deployment: YOUR_HTTPS_SUBDOMAIN
+- GCP External IP: YOUR_STATIC_IP
+
+### Deployment Summary
+
+This application is deployed to a Google Cloud
+Compute Engine VM running Debian Linux and Nginx.
+
+The application is cloned from GitHub into ~/app
+and its files are copied into /var/www/html
+for Nginx to serve.
+
+### Linux Commands
+
+- git clone clones the repository onto the VM.
+- sudo cp -a copies application files to Nginx.
+- curl -I tests the web server response.
+
 ## SSH Access Verification
 
 I successfully connected to my GCP VM from my local
