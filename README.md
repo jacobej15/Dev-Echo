@@ -21,7 +21,7 @@ computer using SSH key authentication.
 Both my public SSH key and the instructor's
 student-key.pub are authorized through GCP VM metadata.
 
-[SSH Verification Issue #X]([YOUR_ISSUE_URL](https://github.com/jacobej15/Dev-Echo/issues/1#issue-6733066841)
+[SSH Verification Issue](https://github.com/jacobej15/Dev-Echo/issues/1#issue-6733066841)
 
 
 ## Demo accounts
