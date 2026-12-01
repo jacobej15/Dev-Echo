@@ -13,7 +13,16 @@ A front-end campus directory prototype for the University of North Alabama proje
 - The admin inspector displays demo users, records, session storage, and the complete application state.
 - Demo credentials and meaningful load, sign-in, and data-operation logs are printed to the browser console.
 
-https://github.com/jacobej15/Dev-Echo/issues/1#issue-6733066841
+## SSH Access Verification
+
+I successfully connected to my GCP VM from my local
+computer using SSH key authentication.
+
+Both my public SSH key and the instructor's
+student-key.pub are authorized through GCP VM metadata.
+
+[SSH Verification Issue #X]([YOUR_ISSUE_URL](https://github.com/jacobej15/Dev-Echo/issues/1#issue-6733066841)
+
 
 ## Demo accounts
 
