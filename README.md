@@ -13,6 +13,8 @@ A front-end campus directory prototype for the University of North Alabama proje
 - The admin inspector displays demo users, records, session storage, and the complete application state.
 - Demo credentials and meaningful load, sign-in, and data-operation logs are printed to the browser console.
 
+https://github.com/jacobej15/Dev-Echo/issues/1#issue-6733066841
+
 ## Demo accounts
 
 The same credentials are printed in the browser developer console on each page. These are public demo credentials, not real secrets.
